@@ -1,0 +1,14 @@
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\bin\Debug\net8.0\EmployeeApplication.exe
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\bin\Debug\net8.0\EmployeeApplication.deps.json
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\bin\Debug\net8.0\EmployeeApplication.runtimeconfig.json
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\bin\Debug\net8.0\EmployeeApplication.dll
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\bin\Debug\net8.0\EmployeeApplication.pdb
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.AssemblyInfoInputs.cache
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.AssemblyInfo.cs
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.csproj.CoreCompileInputs.cache
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.dll
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\refint\EmployeeApplication.dll
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.pdb
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\EmployeeApplication.genruntimeconfig.cache
+C:\Users\zains\OneDrive\Desktop\C# for Beginners\EmployeeApplication\EmployeeApplication\obj\Debug\net8.0\ref\EmployeeApplication.dll
